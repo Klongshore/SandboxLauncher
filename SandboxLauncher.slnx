@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SandboxLauncher.App/SandboxLauncher.App.csproj" />
+    <Project Path="src/SandboxLauncher.Core/SandboxLauncher.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SandboxLauncher.Core.Tests/SandboxLauncher.Core.Tests.csproj" />
+  </Folder>
+</Solution>
